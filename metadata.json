@@ -1,0 +1,6 @@
+{
+  "name": "Cognitive AI Dashboard",
+  "description": "Host-confined cognitive AI security workstation for preventing AI hallucination and personal data leakage. Developed by Team Cyber Techies, Dept. of ISE, Jain Institute of Technology, Davangere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
